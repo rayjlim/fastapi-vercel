@@ -16,23 +16,23 @@ Uses Python Fastapi framework
 1. `git clone && cd fastapi-vercel`
 2. _(Recommended)_ Create a virtual environment and activate it
 
-    ```bash
-    python -m venv env
+   ```bash
+   python -m venv env
 
-    source env/bin/activate
-    ```
+   source env/bin/activate
 
+   ```
 3. Install dependencies
 
-    ```bash
-    pip install -r requirements.txt
-    ```
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 4. Deploy to Vercel
 
-    ```bash
-    vercel
-    ```
+   ```bash
+   vercel
+   ```
 
 ---
 
